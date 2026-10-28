@@ -5,7 +5,7 @@ nav_order: 2
 ---
 # Zeitplan
 
-## Mittwoch
+## Donnerstag
 <dl>
     <dt>10:00 - 11:00</dt>
     <dd>Einführung und Kennenlernen</dd>
@@ -23,18 +23,18 @@ nav_order: 2
     <dd>Abschlussrunde</dd>
 </dl>
 
-## Donnerstag
+## Freitag
 
 <dl>
     <dt>10:00 - 11:00</dt>
-    <dd>Einführung und Wiederholung</dd>
-    <dt>11:00 - 11:15</dt>
-    <dd>Erklärungen</dd>
-    <dt>11:15 - 12:30</dt>
+    <dd>Wiederholung und Erklärung</dd>
+    <dt>11:00 - 12:00</dt>
     <dd>Programmieren</dd>
-    <dt>12:30 - 13:15</dt>
+    <dt>12:00 - 12:45</dt>
     <dd>Mittagspause</dd>
-    <dt>13:15 - 14:00</dt>
+    <dt>12:45 - 13:00</dt>
+    <dd>Exkurs: Die Welt von Fleet IT</dd>
+    <dt>13:00 - 14:00</dt>
     <dd>Programmieren</dd>
     <dt>14:00 - 15:00</dt>
     <dd>Vorstellung der Webseiten und Abschlussrunde</dd>
